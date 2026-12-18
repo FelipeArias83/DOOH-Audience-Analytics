@@ -1,0 +1,21 @@
+# Interfaz y Dashboard
+streamlit>=1.38.0
+
+# Visión Artificial y Procesamiento
+opencv-python-headless>=4.10.0.84
+mediapipe==0.10.18
+deepface==0.0.99
+tensorflow==2.16.2
+tf-keras==2.16.0
+
+# Análisis de Datos
+pandas>=2.2.0
+numpy>=1.24.0,<2
+
+# Utilidades para Python 3.13
+setuptools
+wheel
+tornado>=6.3,<6.5
+
+# Evita versiones antiguas incompatibles con Python 3.12/Tornado en Streamlit Cloud
+streamlit-webrtc>=0.64.0
