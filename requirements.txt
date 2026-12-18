@@ -19,3 +19,6 @@ tornado>=6.3,<6.5
 
 # Evita versiones antiguas incompatibles con Python 3.12/Tornado en Streamlit Cloud
 streamlit-webrtc>=0.64.0
+
+# Comunicación serial con hardware
+pyserial>=3.5
