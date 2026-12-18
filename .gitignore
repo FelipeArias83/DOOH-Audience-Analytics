@@ -39,3 +39,15 @@ Thumbs.db
 .streamlit/
 data/*.db
 data/*.db-*
+
+# Local data / databases / media
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.mp4
+*.avi
+.idea/
+*.swp
+.claude/

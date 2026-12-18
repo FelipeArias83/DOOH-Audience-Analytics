@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Felipe Arias. All rights reserved.
+# Proprietary software - see LICENSE file for terms.
+
 import serial
 import time
 

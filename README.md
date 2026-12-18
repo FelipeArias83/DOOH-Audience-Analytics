@@ -33,8 +33,8 @@
 ### 1. Clonar el Proyecto
 ```bash
 cd c:\proyectos\marketing\
-git clone <repo-url> visionMarketing
-cd visionMarketing
+git clone https://github.com/FelipeArias83/DOOH-Audience-Analytics-main.git
+cd DOOH-Audience-Analytics-main
 ```
 
 ### 2. Crear Entorno Virtual
@@ -62,7 +62,7 @@ La app se abrirá en `http://localhost:8501`
 ## 📁 Estructura del Proyecto
 
 ```
-visionMarketing/
+DOOH-Audience-Analytics-main/
 ├── app/
 │   ├── main.py              # App principal con Streamlit
 │   ├── reports.py           # Módulo de reportes y base de datos
@@ -230,6 +230,7 @@ pip install "protobuf<5,>=4.25.3" --force-reinstall
 
 ## 👤 Autor
 
+**Felipe Arias** — © 2026  
 Proyecto de Visión Artificial para Marketing Analytics  
 **Fecha:** Abril 2026
 
@@ -246,7 +247,9 @@ Para problemas o sugerencias:
 
 ## 📜 Licencia
 
-Proyecto propietario para uso interno en marketing.
+Copyright © 2026 Felipe Arias. Todos los derechos reservados.
+
+Este software es propiedad exclusiva de su autor. No se permite copiar, modificar, distribuir ni usar el código sin autorización previa por escrito. Ver el archivo [LICENSE](LICENSE).
 
 ---
 

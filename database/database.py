@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Felipe Arias. All rights reserved.
+# Proprietary software - see LICENSE file for terms.
+
 import pandas as pd
 import sqlite3
 from datetime import datetime
